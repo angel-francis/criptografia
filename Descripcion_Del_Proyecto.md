@@ -1,10 +1,10 @@
-# 🔐 Proyecto de Encriptación (AES-256-GCM y RSA-2048-OAEP)
+# Proyecto de Encriptación (AES-256-GCM y RSA-2048-OAEP)
 
 Aplicación de consola desarrollada en **Java 25** (`com.SA.encriptacion`) que implementa y demuestra el funcionamiento práctico de algoritmos de cifrado **simétrico** y **asimétrico**, incorporando mecanismos de validación de integridad y autenticidad sobre mensajes ingresados por el usuario.
 
 ---
 
-## 📋 Descripción del Proyecto
+## Descripción del Proyecto
 
 El proyecto simula un flujo seguro de protección de información mediante una arquitectura modular con separación de responsabilidades. A partir de una entrada de texto por consola, el sistema ejecuta dos esquemas criptográficos distintos:
 
@@ -13,7 +13,7 @@ El proyecto simula un flujo seguro de protección de información mediante una a
 
 ---
 
-## 🛠️ Tecnologías y APIs Utilizadas
+## Tecnologías y APIs Utilizadas
 
 * **Lenguaje:** Java 25 (`--release 25`), haciendo uso de `record` inmutables y bloques `try-with-resources`.
 * **Estructura del Proyecto:** Estándar Maven (`src/main/java/com/SA/encriptacion/`), sin dependencias externas de terceros.
@@ -30,7 +30,7 @@ El proyecto simula un flujo seguro de protección de información mediante una a
 
 ---
 
-## 📂 Estructura del Código
+## Estructura del Código
 
 ```text
 src/main/java/com/SA/encriptacion/
@@ -44,7 +44,7 @@ src/main/java/com/SA/encriptacion/
 
 ---
 
-## 🚀 Cómo Ejecutarlo
+## Cómo Ejecutarlo
 
 ### Requisitos previos
 * Tener instalado **JDK 25** y configurado en las variables de entorno (`JAVA_HOME` y `PATH`).
